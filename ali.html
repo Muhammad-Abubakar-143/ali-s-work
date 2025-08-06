@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD" crossorigin="anonymous" />
+  <link rel="stylesheet" href="./ali.css" />
+</head>
+
+<body>
+  <!-- navabar -->
+  <div class="container-fluid bg-warning py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <!-- icons -->
+      <div class="d-flex gap-5">
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-twitter"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-linkedin"></i>
+      </div>
+      <!-- text -->
+      <div>
+        <p class="mb-0">long established fact that a reader will be</p>
+      </div>
+    </div>
+  </div>
+  <!-- main navbar -->
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary shadow py-3">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="https://themewagon.github.io/lighten/images/logo.jpg" alt="" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center flex-grow-0" id="navbarSupportedContent">
+        <ul class="navbar-nav d-flex gap-5 align-items-center mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active fs-5 fw-medium" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fs-5 fw-medium" href="#">Link</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fs-5 fw-medium" href="#">Link</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fs-5 fw-medium" href="#">Link</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fs-5 fw-medium" href="#">Link</a>
+          </li>
+        </ul>
+      </div>
+      <div class="collapse navbar-collapse flex-grow-0" id="navbarSupportedContent">
+        <button class="btn btn-warning px-5">Login</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- carousel -->
+
+  <div id="carouselExampleCaptions" class="carousel slide">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://themewagon.github.io/lighten/images/banner2.jpg" class="d-block w-100" alt="..." />
+        <div class="carousel-caption bottom-3 d-block text-black text-start width-fit">
+          <h1 class="display-1">
+            Our <br />
+            <span class="fw-bold">Latest</span> <br />
+            <span class="fw-bold active">Product</span>
+          </h1>
+          <p class="fw-medium fs-5">
+            It is a long established fact that a reader <br />
+            will be distracted by the readable content of a page
+          </p>
+          <button class="btn btn-warning background-hover-black border-0 px-5 py-2 rounded-pill border-radius-top">
+            See More Products
+          </button>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://themewagon.github.io/lighten/images/banner2.jpg" class="d-block w-100" alt="..." />
+        <div class="carousel-caption d-block">
+          <h5>Second slide label</h5>
+          <p>Some representative placeholder content for the second slide.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://themewagon.github.io/lighten/images/banner2.jpg" class="d-block w-100" alt="..." />
+        <div class="carousel-caption d-block">
+          <h5>Third slide label</h5>
+          <p>Some representative placeholder content for the third slide.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <div class="p-3 bg-black rounded-3">
+        <span class="carousel-control-prev-icon text-light" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </div>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <div class="bg-black p-3 rounded-3">
+        <span class="carousel-control-next-icon text-light" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </div>
+    </button>
+  </div>
+  <section class="container-fluid py-5 px-0">
+    <div class="container text-center">
+      <h1 class="display-3 fw-semibold">
+        <span class="active">Why</span> choose us
+      </h1>
+      <p class="fs-3 fw-medium">Fastest repair service with best price!</p>
+    </div>
+    <div class="bg-warning">
+      <div class="container bg-light py-5 px-2 ps-4 shadow">
+        <div class="row">
+          <div class="col text-center">
+            <div class="card border-0 align-items-center" style="width: 18rem">
+              <img src="https://themewagon.github.io/lighten/icon/1.png" class="card-img-top w-50" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">
+                  Some quick example text to build on the card title and make
+                  up the bulk of the card’s content.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card border-0 align-items-center" style="width: 18rem">
+              <img src="https://themewagon.github.io/lighten/icon/2.png" class="card-img-top w-50" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">
+                  Some quick example text to build on the card title and make
+                  up the bulk of the card’s content.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card border-0 align-items-center" style="width: 18rem">
+              <img src="https://themewagon.github.io/lighten/icon/3.png" class="card-img-top w-50" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">
+                  Some quick example text to build on the card title and make
+                  up the bulk of the card’s content.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col text-center">
+            <div class="card border-0 align-items-center" style="width: 18rem">
+              <img src="https://themewagon.github.io/lighten/icon/4.png" class="card-img-top w-50" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">Card title</h5>
+                <p class="card-text">
+                  Some quick example text to build on the card title and make
+                  up the bulk of the card’s content.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex justify-content-center align-items-center mt-4">
+          <button class="btn btn-outline-warning text-black px-5 py-2 rounded-0 fs-5">CLICK HERE</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="pb-5">
+    <div class="container-fluid text-center">
+      <h1 class="display-4 fw-semibold"><span class="active">SERVICES</span>PROCESS</h1>
+      <p class="fs-4 fw-medium ">EAY AND EFFECTIVE WAY TO GET YOUR DEVICES REPAIRED</p>
+    </div>
+    <div class="container text-center">
+      <div class="row row-gap-5 column-gap-5 py-3 px-3">
+        <div class="col d-flex justify-content-center align-items-center flex-column bg-light py-3 px-5 shadow  ">
+          <img src="https://themewagon.github.io/lighten/icon/service1.png" alt="">
+          <h1>Fast service</h1>
+          <p class="m-0">Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
+        </div>
+        <div class="col d-flex justify-content-center align-items-center flex-column bg-light py-3 px-5 shadow ">
+          <img src="https://themewagon.github.io/lighten/icon/service4.png" alt="">
+          <h1>Affordable services</h1>
+          <p class="m-0">Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
+        </div>
+        <div class="col d-flex justify-content-center align-items-center flex-column bg-light py-3 px-5 shadow ">
+          <img src="https://themewagon.github.io/lighten/icon/service2.png" alt="">
+          <h1>Secure payments</h1>
+          <p class="m-0">Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
+        </div>
+      </div>
+    </div>
+    <div class="container text-center">
+      <div class="row row-gap-5 column-gap-5 py-3 px-3">
+        <div class="col d-flex justify-content-center align-items-center flex-column bg-light py-3 px-5 shadow ">
+          <img src="https://themewagon.github.io/lighten/icon/service5.png" alt="">
+          <h1>90 Days warranty</h1>
+          <p class="m-0">Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
+        </div>
+        <div class="col d-flex justify-content-center align-items-center flex-column bg-light py-3 px-5  shadow ">
+          <img src="https://themewagon.github.io/lighten/icon/service3.png" alt="">
+          <h1>Expert team</h1>
+          <p class="m-0">Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
+        </div>
+        <div class="col d-flex justify-content-center align-items-center flex-column bg-light py-3 px-5 shadow">
+          <img src="https://themewagon.github.io/lighten/icon/service6.png" alt="">
+          <h1>Award winning</h1>
+          <p class="m-0">Exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="container py-5">
+    <h1 class="display-4 fw-semibold"><span class="active">OUR</span> PRODUCTS</h1>
+    <p class="fs-4 fw-medium">We package the products with best services to make you a happy customer.</p>
+  </div>
+  <section class="container-fluid p-0" style="background-image:url(https://themewagon.github.io/lighten/images/bg.jpg);  background-repeat: no-repeat;">
+    <div class="bg-light m-0 p-0 bg-opacity-75">
+      <div class="container py-5">
+        <div class="row gap-5">
+          <div class="col bg-secondary-subtle p-4 d-flex justify-content-center align-items-center flex-column">
+            <img src="https://themewagon.github.io/lighten/icon/p1.png" alt="">
+            <h5>Norton Internet Security</h5>
+            <h3>$25.00</h3>
+          </div>
+          <div class="col bg-secondary-subtle p-4 d-flex justify-content-center align-items-center flex-column">
+            <img src="https://themewagon.github.io/lighten/icon/p3.png" alt="">
+            <h5>Norton Internet Security</h5>
+            <h3>$25.00</h3>
+          </div>
+          <div class="col bg-secondary-subtle p-4 d-flex justify-content-center align-items-center flex-column">
+            <img src="https://themewagon.github.io/lighten/icon/p3.png" alt="">
+            <h5>Norton Internet Security</h5>
+            <h3>$25.00</h3>
+          </div>
+          <div class="col bg-secondary-subtle p-4 d-flex justify-content-center align-items-center flex-column">
+            <img src="https://themewagon.github.io/lighten/icon/p3.png" alt="">
+            <h5>Norton Internet Security</h5>
+            <h3>$25.00</h3>
+          </div>
+        </div>
+        <div class="row gap-5 mt-5">
+          <div class="col bg-secondary-subtle p-4 d-flex justify-content-center align-items-center flex-column">
+            <img src="https://themewagon.github.io/lighten/icon/p4.png" alt="">
+            <h5>Norton Internet Security</h5>
+            <h3>$25.00</h3>
+          </div>
+          <div class="col bg-secondary-subtle p-4 d-flex justify-content-center align-items-center flex-column">
+            <img src="https://themewagon.github.io/lighten/icon/p1.png" alt="">
+            <h5>Norton Internet Security</h5>
+            <h3>$25.00</h3>
+          </div>
+          <div class="col bg-secondary-subtle p-4 d-flex justify-content-center align-items-center flex-column">
+            <img src="https://themewagon.github.io/lighten/icon/p3.png" alt="">
+            <h5>Norton Internet Security</h5>
+            <h3>$25.00</h3>
+          </div>
+          <div class="col bg-secondary-subtle p-4 d-flex justify-content-center align-items-center flex-column">
+            <img src="https://themewagon.github.io/lighten/icon/p3.png" alt="">
+            <h5>Norton Internet Security</h5>
+            <h3>$25.00</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid bg-light py-5 bg-opacity-75 mt-3">
+      <div class="container ">
+        <h1 class="display-4 fw-normal">What Clients Say?</h1>
+
+        <div id="carouselExampleSlidesOnly" class="carousel slide mt-5" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div>
+        <div class="d-flex gap-4 align-items-center">
+          <img src="https://themewagon.github.io/lighten/images/lllll.png" alt="bandy ki shakl">
+          <div>
+            <h3 class="text-black">Jone Due</h3>
+            <p class="text-black fs-5 fst-italic fw-semibold">12/02/2019</p>
+          </div>
+        </div>
+        <div class="mt-5">
+          <p class="text-black fs-5 fw-normal">You guys rock! Thank you for making it painless, pleasant and most of all hassle free! I wish I would have thought of it first. I am really satisfied with my first laptop service.
+            <br>
+            You guys rock! Thank you for making it painless, pleasant and most of all hassle free! I wish I would have thought of it first. I am</p>
+        </div>
+      </div>
+      
+    </div>
+    <div class="carousel-item">
+     <div>
+        <div class="d-flex gap-4 align-items-center">
+          <img src="https://themewagon.github.io/lighten/images/lllll.png" alt="bandy ki shakl">
+          <div>
+            <h3 class="text-black">Jone Due</h3>
+            <p class="text-black fs-5 fst-italic fw-semibold">12/02/2019</p>
+          </div>
+        </div>
+        <div class="mt-5">
+          <p class="text-black fs-5 fw-normal">You guys rock! Thank you for making it painless, pleasant and most of all hassle free! I wish I would have thought of it first. I am really satisfied with my first laptop service.
+            <br>
+            You guys rock! Thank you for making it painless, pleasant and most of all hassle free! I wish I would have thought of it first. I am</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div>
+        <div class="d-flex gap-4 align-items-center">
+          <img src="https://themewagon.github.io/lighten/images/lllll.png" alt="bandy ki shakl">
+          <div>
+            <h3 class="text-black">Jone Due</h3>
+            <p class="text-black fs-5 fst-italic fw-semibold">12/02/2019</p>
+          </div>
+        </div>
+        <div class="mt-5">
+          <p class="text-black fs-5 fw-normal">You guys rock! Thank you for making it painless, pleasant and most of all hassle free! I wish I would have thought of it first. I am really satisfied with my first laptop service.
+            <br>
+            You guys rock! Thank you for making it painless, pleasant and most of all hassle free! I wish I would have thought of it first. I am</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  
+      </div>
+    </div>
+
+
+    <div class="container-fluid margin-top ">
+      <div class="container bg-warning py-3 px-5 d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <div>
+          
+          <div class="d-flex align-items-center gap-4">
+            <h1 class="fs-2 fw-bold text-light">REQUEST A FREE QUOTE</h1>
+            <i class="bi bi-voicemail fs-1"></i>
+          </div>
+          
+          <p class="fs-3">Get answers and advice from people you want it from.</p>
+        </div>
+        <div> 
+          <button type="button" class="btn btn-primary btn-lg bg-black border-0 rounded-5 px-5">GET QUOTE</button>
+        </div>
+        
+      </div>
+
+    </div>
+
+    <div class="container-fluid p-0">
+      <iframe class="w-100" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1804.552462036108!2d7.04233130194975!3d49.25480048082331!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4795b65faad2ce4f%3A0xdf77444e039a71b1!2sSaarland%20University!5e1!3m2!1sen!2s!4v1754471073856!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </div>
+
+  </section>
+
+
+
+  <footer>
+    <div class="bg-black container-fluid">
+<div class="container py-5">
+  <div class="d-flex align-items-center justify-content-center gap-5 text-light">
+    <i class="bi bi-facebook"></i>
+        <i class="bi bi-twitter"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-linkedin"></i>
+  </div>
+  <div class="pt-5">
+     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+    <div class="col">
+      <h1 class="fs-2 fw-medium text-light mb-5">conatct us</h1>
+      <p class="fs-5 text-light">
+      123 Second Street Fifth Avenue,<br>
+Manhattan, New York<br>
++987 654 3210  
+      </p>
+    </div>
+    <div class="col">
+      <h1 class="fs-2 fw-medium text-light mb-5">additional links</h1>
+      <ul class="list-unstyled">
+        <li><a class="text-decoration-none hover-yellow text-light fs-5" href="#">links</a></li>
+        <li><a class="text-decoration-none hover-yellow text-light fs-5" href="#">links</a></li>
+        <li><a class="text-decoration-none hover-yellow text-light fs-5" href="#">links</a></li>
+        <li><a class="text-decoration-none hover-yellow text-light fs-5" href="#">links</a></li>
+        <li><a class="text-decoration-none hover-yellow text-light fs-5" href="#">links</a></li>
+      </ul>
+    </div>
+    <div class="col">
+      <h1 class="fs-2 fw-medium text-light mb-5" >service</h1>
+      <ul class="list-unstyled">
+        <li><a class="text-decoration-none hover-yellow text-light fs-5" href="#">links</a></li>
+        <li><a class="text-decoration-none hover-yellow text-light fs-5" href="#">links</a></li>
+        <li><a class="text-decoration-none hover-yellow text-light fs-5" href="#">links</a></li>
+        <li><a class="text-decoration-none hover-yellow text-light fs-5" href="#">links</a></li>
+        <li><a class="text-decoration-none hover-yellow text-light fs-5" href="#">links</a></li>
+      </ul>
+    </div>
+    <div class="col">
+      <h1 class="fs-2 fw-medium text-light mb-5">About lighten</h1>
+      <p class="fs-5 text-light" >Tincidunt elit magnis nulla facilisis. Dolor Sapien nunc amet ultrices,</p>
+    </div>
+  </div>
+  </div>
+</div>
+    </div>
+    <div class="container-fluid bg-warning py-3 text-center fs-5">
+      <p class="m-0">Copyright 2019 All Right Reserved By Free html Templates Distributed By<a href="#" class="text-decoration-none text-dark"> ThemeWagon</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

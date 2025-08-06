@@ -1,0 +1,28 @@
+.active{
+    color: #FFC221 !important;
+}
+.btn-warning:hover{
+    color: white;
+}
+.nav-link:hover{
+    color: #FFC221;
+}
+
+.width-fit{
+    width: fit-content;
+}
+.border-radius-top{
+    border-top-right-radius: 0 !important;
+}
+.background-hover-black:hover{
+    background-color: black;
+}
+.bottom-3{
+    bottom: 7.25rem;
+}
+.margin-top{
+    margin-top: 100px !important;
+}
+.hover-yellow:hover{
+    color: #FFC221 !important;
+}
